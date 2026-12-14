@@ -1,6 +1,6 @@
 #include <iostream>
 #include <vector>
-#include <cmath> // только для sqrt()
+#include <cmath> //  для sqrt()
 using namespace std;
 
 class Statistics {
