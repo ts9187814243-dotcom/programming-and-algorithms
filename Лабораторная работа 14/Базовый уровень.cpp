@@ -2,7 +2,7 @@
 
 using namespace std;
 
-// Определение класса Fraction (дробь)
+// Определение класса Fraction (дробь) 
 class Fraction {
 private:
     int numerator;   // числитель
